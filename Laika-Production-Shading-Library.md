@@ -1,7 +1,3 @@
-# Production Shading Nodes
-
-<div id="toc"></div>
-
 ## Introduction and Overview
 
 ***This document is under construction***.
