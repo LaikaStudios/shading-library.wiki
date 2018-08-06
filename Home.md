@@ -1,4 +1,4 @@
-# Laika Production Shading Library
+# Production Shading Library
 ***This document is under construction***.
 
 ## Shading Nodes
