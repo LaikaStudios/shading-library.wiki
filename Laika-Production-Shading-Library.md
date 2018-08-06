@@ -2,7 +2,7 @@
 
 ***This document is under construction***.
 
-## Laika Shading Nodes
+## Shading Nodes
 
 The shading library development directories are organized first by what language a node is written in, then by its functional category. For shading purposes, only its category really matters.
 
