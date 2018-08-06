@@ -4,7 +4,7 @@
 
 ## Shading Nodes
 
-The shading library development directories are organized first by what language a node is written in, then by its functional category. For shading purposes, only its category really matters.
+The shading library directories are organized first by what language a node is written in, then by its functional category. For shading purposes, only its category really matters.
 
 ### [[/shading_nodes/material|Material]]
 osl/material/PxrSurface
