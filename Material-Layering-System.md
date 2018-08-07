@@ -4,7 +4,7 @@ The Material Layering System is built on four custom [RenderMan](https://renderm
 The *osl/material/PxrSurface* shader node defines a single material based on the [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) bxdf responses plus a set of corresponding displacements. It forms a complete material, allowing control over all the connectable (non-constant) surface response parameters and surface displacements.
 
 # PxrSurface_Controls
-The *PxrSurface_Controls* node is a katana macro that is placed at the end of a material layering chain and produces the **prmanBrdf** and **prmanDisplacement** outputs that are then connected to a katana **NetworkMaterial** or similar node type. It also provides the user interface to all the non-connectable (constant) [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) controls. Internally, it contains the other "glue" shader nodes that produce the material layering functionality. 
+The *PxrSurface_Controls* node is a katana macro that is placed at the end of a material layering chain and produces the **prmanBrdf** and **prmanDisplacement** outputs that are then connected to a katana **NetworkMaterial** or similar node type. It also provides the user interface to all the non-connectable (constant) [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) controls. Internally, it contains the other "glue" shader nodes that produce the Material Layering functionality. 
 
 ## Glue Shader Nodes
 These shaders are used inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#PxrSurface_Controls) katana macro. They are not exposed to the end user.
