@@ -10,7 +10,7 @@ The *PxrSurface_Controls* node is a katana macro that is placed at the end of a 
 These shaders are used inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#PxrSurface_Controls) katana macro. They are not exposed to the end user.
 
 ### osl/material/PxrSurfaceAdapter
-The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of last *osl/material/PxrSurface* shader in a material layering chain to the parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) shader, and to output other values used for controlling displacement.
+The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of last *osl/material/PxrSurface* shader in a Material Layering chain to the parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) shader, and to output other values used for controlling displacement.
 
 ### ris/data/GetPN
 *ris/data/GetPN* produces the surface's original, undisplaced **Po** and **No** values. These are used by the Material Layering System to generate the final displaced surface **P** and shading normal values.
