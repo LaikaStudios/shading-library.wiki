@@ -1,11 +1,10 @@
-# Production Shading Library
-***This document is under construction***.
+# Introduction
+The Production Shading Library at Laika is developed in a Linux environment. Specifically, Fedora. This initial release does not contain any facilities for building in other operating system environments. That said, as long as the necessary `c++` compiler and `make` commands are available, it should be relatively simple to build the shading-library code on other platforms.
 
-## Shading Nodes
+# Contents
+Since the shading-library repository contains only those portions of Laika's Production Shading Library that have been open sourced, each component is documented individually in the following sections.
 
-The shading-library directories are organized first by what application it's used in, then by what language a node is written in, then by its functional category. The osl and ris directories have an implied RenderMan application enclosing them.
+## Material Layering
+First, the Material Layering System encapsulates a &quot;material&quot;, which is the combination of a set of responses to illumination (the set of bxdf's) *plus* the surface displacement, into a single shading node. Secondly, it allows materials to be layered one over the other simply by connecting one material node to another in a daisy-chain to define their layering order. Lastly, the materials' displacements and bxdf responses combine intuitively and in a physically realistic way automatically. Adding, removing, or altering a single material layer is trivial and involves handling just a single node in the material layering chain. All interactions with the other layered materials maintain their physically correct combination with the altered node and each other.
 
-For shading purposes, only the shader category directory under the osl or ris directories really matters.
-
-### [[/shading_nodes/material|Material]]
-osl/material/PxrSurface
+Other layering systems use separate shading graphs for the bxdf and displacement portions, which makes using them extremely cumbersome and non-intuitive, and their layering is based on low-level mixing nodes that require the shading network author to manually construct all aspects of their combination. This results in very complicated shading graphs which are extremely difficult to navigate and modify, as there is no way to cleanly define a single material separate from its combination with the rest of the materials in the overall bxdf and displacement networks.
