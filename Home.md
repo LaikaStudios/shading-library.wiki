@@ -1,5 +1,5 @@
 # Introduction
-The Production Shading Library at Laika is developed in a Linux environment. Specifically, Fedora. This initial release does not contain any facilities for building in other operating system environments. That said, as long as the necessary `c++` compiler and `make` commands are available, it should be relatively simple to build the shading-library code on other platforms.
+The Production Shading Library at Laika is developed in a Linux environment. Specifically, [Fedora](https://getfedora.org). This initial release does not contain any facilities for building in other operating system environments. That said, as long as the necessary `c++` compiler and `make` commands are available, it should be relatively simple to build the shading-library code on other platforms.
 
 # Contents
 Since the shading-library repository contains only those portions of Laika's Production Shading Library that have been open sourced, each component is documented individually in the following sections.
