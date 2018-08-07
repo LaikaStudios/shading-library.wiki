@@ -1,4 +1,7 @@
-The Material Layering System is built on four shading nodes. Only the *osl/material/PxrSurface* node is used directly. The other three are "glue" nodes that are contained inside a Katana macro.
+The Material Layering System is built on four shading nodes. Only the [osl/material/PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#oslmaterialpxrsurface) node is used directly. The other three are "glue" nodes that are contained inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#PxrSurface_Controls) katana macro.
 
 # osl/material/PxrSurface
 The *osl/material/PxrSurface* node defines a single material based on the [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) bxdf responses and a set of corresponding displacements. It forms a complete material, allowing control over all the connectable (non-constant) surface response parameters and surface displacements.
+
+# PxrSurface_Controls
+The *PxrSurface_Controls* node is a katana macro that is placed at the end of a material layering chain and produces the **prmanBrdf** and **prmanDisplacement** outputs that are then connected to a katana **NetworkMaterial** node. It also provides the user interface to all the non-connectable (constant) [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) controls. Internally, it contains the other "glue" shading nodes that produce the material layering functionality. 
