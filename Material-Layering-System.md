@@ -1,0 +1,1 @@
+The *osl/material/PxrSurface* node defines a single material based on the **PxrSurface** bxdf responses and a set of corresponding displacements. It forms a complete material, allowing control over all the connectable (non-constant) surface response parameters and surface displacements.
