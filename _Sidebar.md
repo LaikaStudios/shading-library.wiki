@@ -1,1 +1,0 @@
-# [Implementation](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System#implementation)
