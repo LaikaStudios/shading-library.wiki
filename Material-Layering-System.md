@@ -35,7 +35,7 @@ The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of the
 
 ## osl/material/PxrSurface
 
-| material_PxrSurface | Clear Coat, Primary, and Secondary Specular |
+| Node, Pattern Ramp, Displacement, and Global | Clear Coat, Primary, and Secondary Specular |
 | :-----------------: | :-----------------------------------------: |
 | ![materialPxrSurface00.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurface00.png) | ![materialPxrSurfaceClearPrimarySecondary.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceClearPrimarySecondary.png) |
 
