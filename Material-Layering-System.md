@@ -34,6 +34,18 @@ The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of the
 # User Interface
 
 ## osl/material/PxrSurface
-![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurface00.png) ![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceClearPrimarySecondary.png)
+
+| material_PxrSurface | Clear Coat, Primary, and Secondary Specular |
+| :-----------------: | :-----------------------------------------: |
+| ![materialPxrSurface00.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurface00.png) | ![materialPxrSurfaceClearPrimarySecondary.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceClearPrimarySecondary.png) |
+
+| Iridescence, Fuzz, Diffuse, and Scatter | Subsurface, Glass, and Glow |
+| :-------------------------------------: | :-----------------------------------------: |
+| ![materialPxrSurfaceIriFuzzDiffScatter.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceIriFuzzDiffScatter.png) | ![materialPxrSurfaceSubGlassGlow.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceSubGlassGlow.png) |
+
+| Displacement Float | Displacement Vector |
+| :----------------: | :-----------------: |
+| ![materialPxrSurfaceDispFloat.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceDispFloat.png) | ![materialPxrSurfaceDispVector.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceDispVector.png) |
+
 
 ## PxrSurface_Controls
