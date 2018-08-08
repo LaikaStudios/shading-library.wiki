@@ -1,19 +1,30 @@
+The term "material" is somewhat overloaded. One use refers to a relatively thin layer of a single substance with its own individual bxdf response characteristics, as in [A Comprehensive Framework for Rendering Layered Materials](http://www.cs.cornell.edu/projects/layered-sg14/) (http://www.cs.cornell.edu/projects/layered-sg14/layered.pdf).
+
+I use the word "stratum" to refer to such an individual bxdf response layer, and the word "material" for the aggregate of such layered strata. In this way, a surface shader such as [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface), which contains a number of individual bxdf responses, defines the response characteristics of a single material.
+
+Now that our terms are clear, let's move on.
+
+First, the **Material Layering System** encapsulates a &quot;material&quot;, which is the combination of a set of responses to illumination (the set of bxdf's) ***plus*** the surface displacement, into a single shading node. Secondly, it allows materials to be layered one over the other simply by connecting one material node to another in a daisy-chain to define their layering order. Lastly, the materials' displacements and bxdf responses combine intuitively and in a physically realistic way automatically. Adding, removing, or altering a single material layer is trivial and involves handling just a single node in the material layering chain. All interactions with the other layered materials maintain their physically correct combination with the altered node and each other.
+
+Other layering systems use separate shading graphs for the bxdf and displacement portions, which makes using them extremely cumbersome and non-intuitive, and their layering is based on low-level mixing nodes that require the shading network author to manually construct all aspects of their combination. This results in very complicated shading graphs which are extremely difficult to navigate and modify, as there is no way to cleanly define a single material separate from its combination with the rest of the materials in the overall bxdf and displacement networks.
+
+# Implementation
 The Material Layering System is built on four custom [RenderMan](https://renderman.pixar.com/product) shader nodes and a katana macro. Only the [osl/material/PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#oslmaterialpxrsurface) shader node and the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#PxrSurface_Controls) katana macro are used directly. The other three shaders are "glue" nodes that are contained inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#PxrSurface_Controls) katana macro.
 
-# osl/material/PxrSurface
+## osl/material/PxrSurface
 The *osl/material/PxrSurface* shader node defines a single material based on the [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) bxdf responses plus a set of corresponding displacements. It forms a complete, individual material, allowing control over all the connectable (non-constant) surface response parameters and surface displacements. It is this node that is daisy-chained with other *osl/material/PxrSurface* nodes to define a multi-layered material.
 
-# PxrSurface_Controls
+## PxrSurface_Controls
 The *PxrSurface_Controls* node is a katana macro that is placed at the end of a material layering chain and produces the **prmanBrdf** and **prmanDisplacement** outputs that are then connected to a katana **NetworkMaterial** or similar node type. It also provides the user interface to all the non-connectable (constant) [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) controls. Internally, it contains the other "glue" shader nodes that produce the Material Layering functionality. 
 
-## Glue Shader Nodes
+### Glue Shader Nodes
 These shaders are used inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#PxrSurface_Controls) katana macro. They are not exposed to the end user.
 
-### osl/material/PxrSurfaceAdapter
+#### osl/material/PxrSurfaceAdapter
 The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of last *osl/material/PxrSurface* shader in a Material Layering chain to the parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) shader, and to output other values used for controlling displacement.
 
-### ris/data/GetPN
+#### ris/data/GetPN
 *ris/data/GetPN* produces the surface's original, undisplaced **Po** and **No** values. These are used by the Material Layering System to generate the final displaced surface **P** and shading normal values.
 
-### ris/displace/SetP
+#### ris/displace/SetP
 *ris/displace/SetP* is used to set the displaced surface's **P** value based on the layered set of materials and their combined displacements.
