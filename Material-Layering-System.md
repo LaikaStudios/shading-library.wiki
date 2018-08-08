@@ -32,4 +32,8 @@ The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of the
 *ris/displace/SetP* is used to set the displaced surface's **P** value based on the layered set of materials and their combined displacements.
 
 # User Interface
+
+## osl/material/PxrSurface
 ![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurface00.png) ![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceClearPrimarySecondary.png)
+
+## PxrSurface_Controls
