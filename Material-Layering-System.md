@@ -55,6 +55,6 @@ The *PxrSurface_Controls* macro has a **Material Input**, a **Presence**, and a 
 
 ![PxrSurfaceControlsNetwork.jpg](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/PxrSurfaceControlsNetwork.jpg)
 
-| PxrSurface_Controls |
-| :--------------------: |
+| PxrSurface_Controls Parameters |
+| :----------------------------: |
 | ![PxrSurface_Controls_v0.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/PxrSurface_Controls_v0.png) |
