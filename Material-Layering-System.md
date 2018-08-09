@@ -36,16 +36,16 @@ The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of the
 ## osl/material/PxrSurface
 In the following parameter lists, the *osl/material/PxrSurface* shader is referenced in the **nodeType** parameter of a **PrmanShadingNode**, and the node's **name** is *material_PxrSurface*.
 
-| Node, Pattern Ramp, Displacement, and Global | Clear Coat, Primary, and Secondary Specular |
-| :-----------------: | :-----------------------------------------: |
+| Node, Pattern Ramp, Displacement, and Global Parameters | Clear Coat, Primary, and Secondary Specular Parameters |
+| :-----------------------------------------------------: | :----------------------------------------------------: |
 | ![materialPxrSurface00.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurface00.png) | ![materialPxrSurfaceClearPrimarySecondary.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceClearPrimarySecondary.png) |
 
-| Iridescence, Fuzz, Diffuse, and Scatter | Subsurface, Glass, and Glow |
-| :-------------------------------------: | :-----------------------------------------: |
+| Iridescence, Fuzz, Diffuse, and Scatter Parameters | Subsurface, Glass, and Glow Parameters |
+| :------------------------------------------------: | :------------------------------------: |
 | ![materialPxrSurfaceIriFuzzDiffScatter.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceIriFuzzDiffScatter.png) | ![materialPxrSurfaceSubGlassGlow.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceSubGlassGlow.png) |
 
-| Displacement Float | Displacement Vector |
-| :----------------: | :-----------------: |
+| Displacement Float Parameters | Displacement Vector Parameters |
+| :---------------------------: | :----------------------------: |
 | ![materialPxrSurfaceDispFloat.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceDispFloat.png) | ![materialPxrSurfaceDispVector.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceDispVector.png) |
 
 
