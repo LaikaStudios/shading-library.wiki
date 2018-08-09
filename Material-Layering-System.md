@@ -6,7 +6,7 @@ Now that our terms are clear, let's move on.
 
 First, the Material Layering System encapsulates a &quot;material&quot;, which is the combination of a set of responses to illumination (the set of bxdf's) ***plus*** the surface displacement, into a single shading node. Secondly, it allows materials to be layered one over the other simply by connecting one material node to another in a daisy-chain to define their layering order. Lastly, the materials' displacements and bxdf responses combine intuitively and in a physically realistic way automatically. Adding, removing, or altering a single material layer is trivial and involves handling just a single node in the material layering chain. All interactions with the other layered materials maintain their physically correct combination with the altered node and each other.
 
-![Katana](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/PxrSurfaceMaterial001.jpg)
+![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/PxrSurfaceMaterial001.jpg)
 
 Other layering systems use separate shading graphs for the bxdf and displacement portions, which makes using them extremely cumbersome and non-intuitive, and their layering is based on low-level mixing nodes that require the shading network author to manually construct all aspects of their combination. This results in very complicated shading graphs which are extremely difficult to navigate and modify, as there is no way to cleanly define a single material separate from its combination with the rest of the materials in the overall bxdf and displacement networks.
 
