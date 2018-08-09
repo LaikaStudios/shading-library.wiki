@@ -34,6 +34,7 @@ The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of the
 # User Interface
 
 ## osl/material/PxrSurface
+The *osl/material/PxrSurface* shader is referenced in the **nodeType** parameter of a **PrmanShadingNode**. In the following, the node's **name** is *material_PxrSurface*.
 
 | Node, Pattern Ramp, Displacement, and Global | Clear Coat, Primary, and Secondary Specular |
 | :-----------------: | :-----------------------------------------: |
