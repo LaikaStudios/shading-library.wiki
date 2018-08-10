@@ -36,6 +36,8 @@ The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of the
 # User Interface
 
 ## osl/material/PxrSurface
+The *osl/material/PxrSurface* shader node contains parameters for defining a layerable material. The bxdf parameters are based on the PxrSurface shader. The displacement parameters allow for float and vector displacements. There are also parameters for controlling how the material is combined with other material layers.
+
 In the following parameter lists, the *osl/material/PxrSurface* shader is referenced in the **nodeType** parameter of a **PrmanShadingNode**, and the node's **name** is *material_PxrSurface*.
 
 | Material, Pattern Ramp, Displacement, and Global Parameters | Clear Coat, Primary, and Secondary Specular Parameters |
