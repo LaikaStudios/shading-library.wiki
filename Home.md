@@ -1,4 +1,4 @@
-# Documentation Contents
+# Documentation Content
 Since the shading-library repository contains only those portions of Laika's Production Shading Library that have been open sourced, each component is documented individually in the following sections.
 
 ## [Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System)
