@@ -51,9 +51,9 @@ In the following parameter lists, the *osl/material/v1_PxrSurface* shader is ref
 | ![materialPxrSurfaceDispFloat.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceDispFloat.png) | ![materialPxrSurfaceDispVector.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceDispVector.png) |
 
 
-## PxrSurface_Controls
+## Material_v1_PxrSurface
 
-The *PxrSurface_Controls* macro has a **Material Input**, a **Presence**, and a utility **Socket** input, and produces a **prmanBxdf** and **prmanDisplacement** output. It contains all the constant (non-connectable) settings used by all the connected material layers. For example, if you select the *Artistic* mode in **Primary_Specular**, all Primary Specular responses in all the connected materials will use the *Artistic* mode. This limitation is due to the way RIS bxdf shaders work: only the variable (connectable) parameters can change from one material layer to another.
+The *Material_v1_PxrSurfaceControls* and *Material_v1_PxrSurfaceMulti* macros have one or more **Material Input** inputs, a **Presence** and a utility **Socket** input, and produce a **prmanBxdf** and **prmanDisplacement** output. They contain all the constant (non-connectable) settings used by all the connected material layers. For example, if you select the *Artistic* mode in **Primary_Specular**, all Primary Specular responses in all the connected materials will use the *Artistic* mode. This limitation is due to the way RIS bxdf shaders work: only the variable (connectable) parameters can change from one material layer to another.
 
 ![PxrSurfaceControlsNetwork.jpg](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/PxrSurfaceControlsNetwork.jpg)
 
