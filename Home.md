@@ -14,7 +14,7 @@ To build the contents, execute
 in your local checkout directory of the shading-library. This will put the built contents in a `build` sub-directory.
 
 # Katana Environment
-Assuming you checked out this git repository to `~/shading-library`, katana's execution environment should have the following environment variables set. Using `bash` shell:
+Assuming you checked out this git repository to `~/shading-library` and have built it, katana's execution environment should have the following environment variables set. Using `bash` shell:
 
     # Shading-library installation location.
     export SHADING_LIBRARY="${HOME}/shading-library"
