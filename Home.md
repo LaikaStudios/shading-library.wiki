@@ -40,5 +40,5 @@ Assuming you checked out this git repository to `~/shading-library`, katana's ex
     export RMAN_RIXPLUGINPATH=".:${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins"
     export RMAN_SHADERPATH="${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins:${RMANTREE}/lib/shaders"
 
-    # Katana macro locations.
-    export KATANA_RESOURCES="${KATANA_RESOURCES}:${SHADING_LIBRARY}/katana/${KATANA_SHORT_VERSION}"
+    # Katana resource locations.
+    export KATANA_RESOURCES=".:${RFK_LOCATION}/plugins/Resources/PRMan${RMAN_MAJOR}:${SHADING_LIBRARY}/katana/${KATANA_SHORT_VERSION}"
