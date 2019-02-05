@@ -9,38 +9,36 @@ The Production Shading Library at Laika is developed in a [Linux](https://en.wik
 
 To build the contents, execute
 
-`make clean; make`
+    make clean; make
 
 in your local checkout directory of the shading-library. This will put the built contents in a `build` sub-directory.
 
 # Katana Environment
 Assuming you checked out this git repository to `~/shading-library`, katana's execution environment should have the following environment variables set. Using `bash` shell:
 
-``
-# Shading-library installation location.
-export SHADING_LIBRARY="${HOME}/shading-library"
+    # Shading-library installation location.
+    export SHADING_LIBRARY="${HOME}/shading-library"
 
-# Pixar installation location.
-export PIXAR_ROOT="/opt/pixar"
+    # Pixar installation location.
+    export PIXAR_ROOT="/opt/pixar"
 
-# RenderMan version.
-export RMAN_MAJOR="22"
-export RMAN_MINOR="3"
-export RMAN_MICRO=""
-export RMAN_VERSION="${RMAN_MAJOR}.${RMAN_MINOR}${RMAN_MICRO}"
+    # RenderMan version.
+    export RMAN_MAJOR="22"
+    export RMAN_MINOR="3"
+    export RMAN_MICRO=""
+    export RMAN_VERSION="${RMAN_MAJOR}.${RMAN_MINOR}${RMAN_MICRO}"
 
-# Katana version.
-export KATANA_MAJOR="3"
-export KATANA_MINOR="0"
-export KATANA_MICRO="v6"
-export KATANA_SHORT_VERSION="${KATANA_MAJOR}.${KATANA_MINOR}"
+    # Katana version.
+    export KATANA_MAJOR="3"
+    export KATANA_MINOR="0"
+    export KATANA_MICRO="v6"
+    export KATANA_SHORT_VERSION="${KATANA_MAJOR}.${KATANA_MINOR}"
 
-# RenderMan and shading-library software locations.
-export RMANTREE="${PIXAR_ROOT}/RenderManProServer-${RMAN_VERSION}"
-export RFK_LOCATION="${PIXAR_ROOT}/RenderManForKatana-${RMAN_VERSION}-katana${KATANA_SHORT_VERSION}"
-export RMAN_RIXPLUGINPATH=".:${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins"
-export RMAN_SHADERPATH="${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins:${RMANTREE}/lib/shaders"
+    # RenderMan and shading-library software locations.
+    export RMANTREE="${PIXAR_ROOT}/RenderManProServer-${RMAN_VERSION}"
+    export RFK_LOCATION="${PIXAR_ROOT}/RenderManForKatana-${RMAN_VERSION}-katana${KATANA_SHORT_VERSION}"
+    export RMAN_RIXPLUGINPATH=".:${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins"
+    export RMAN_SHADERPATH="${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins:${RMANTREE}/lib/shaders"
 
-# Katana macro locations.
-export KATANA_RESOURCES="${KATANA_RESOURCES}:${SHADING_LIBRARY}/katana/${KATANA_SHORT_VERSION}"
-``
+    # Katana macro locations.
+    export KATANA_RESOURCES="${KATANA_RESOURCES}:${SHADING_LIBRARY}/katana/${KATANA_SHORT_VERSION}"
