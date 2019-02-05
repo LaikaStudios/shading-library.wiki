@@ -39,8 +39,8 @@ Using `bash` shell:
     # RenderMan and shading-library software locations.
     export RMANTREE="${PIXAR_ROOT}/RenderManProServer-${RMAN_VERSION}"
     export RFK_LOCATION="${PIXAR_ROOT}/RenderManForKatana-${RMAN_VERSION}-katana${KATANA_SHORT_VERSION}"
-    export RMAN_RIXPLUGINPATH=".:${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins"
+    export RMAN_RIXPLUGINPATH="${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins"
     export RMAN_SHADERPATH="${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins:${RMANTREE}/lib/shaders"
 
     # Katana resource locations.
-    export KATANA_RESOURCES=".:${RFK_LOCATION}/plugins/Resources/PRMan${RMAN_MAJOR}:${SHADING_LIBRARY}/katana/${KATANA_SHORT_VERSION}"
+    export KATANA_RESOURCES="${RFK_LOCATION}/plugins/Resources/PRMan${RMAN_MAJOR}:${SHADING_LIBRARY}/katana/${KATANA_SHORT_VERSION}"
