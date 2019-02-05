@@ -16,16 +16,16 @@ Other layering systems use separate shading graphs for the bxdf and displacement
 The Material Layering System is built on four custom [RenderMan](https://renderman.pixar.com/product) shader nodes and a [Katana](https://www.foundry.com/products/katana) macro. Only the [osl/material/PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#oslmaterialpxrsurface) shader node and the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls) macro are used directly. The other three shaders are "glue" nodes that are contained inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls) macro.
 
 ## osl/material/PxrSurface
-The [osl/material/PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#oslmaterialpxrsurface-1) shader node defines a single material based on the [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) bxdf responses plus a set of corresponding displacements. It forms a complete, individual material, allowing control over all the connectable (non-constant) surface response parameters and surface displacements. It is this node that is daisy-chained with other *osl/material/PxrSurface* nodes to define a multi-layered material.
+The [osl/material/v1_PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#oslmaterialpxrsurface-1) shader node defines a single material based on the [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) bxdf responses plus a set of corresponding displacements. It forms a complete, individual material, allowing control over all the connectable (non-constant) surface response parameters and surface displacements. It is this node that is layered with other *osl/material/v1_PxrSurface* nodes to define a multi-layered material.
 
-## PxrSurface_Controls
-The [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls-1) node is a [Katana](https://www.foundry.com/products/katana) macro that is placed at the end of a material layering chain and produces the **prmanBxdf** and **prmanDisplacement** outputs that are then connected to a Katana **NetworkMaterial** or similar node type. It also provides the user interface to all the non-connectable (constant) [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) controls. Internally, it contains the other "glue" shader nodes that produce the Material Layering functionality. 
+## Material_v1_PxrSurfaceControls and Material_v1_PxrSurfaceMulti
+The [Material_v1_PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls-1) nodes are [Katana](https://www.foundry.com/products/katana) macros that produce the **prmanBxdf** and **prmanDisplacement** outputs that are then connected to a Katana **NetworkMaterial** or similar node type. They also provide the user interface to all the non-connectable (constant) [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) controls. Internally, they contain the other "glue" shader nodes that produce the Material Layering functionality. 
 
 ### Glue Shader Nodes
-These shaders are used inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls) macro. They are not exposed to the end user.
+These shaders are used inside the [Material_v1_PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls) macros. They are not exposed to the end user.
 
-#### osl/material/PxrSurfaceAdapter
-The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of the last *osl/material/PxrSurface* shader in a Material Layering chain to the parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) shader, and to output other values used for controlling displacement.
+#### osl/material/v1_PxrSurfaceAdapter
+The *osl/material/v1_PxrSurfaceAdapter's* purpose is to translate the output of the last *osl/material/v1_PxrSurface* shader in a Material Layering chain to the parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) shader, and to output other values used for controlling displacement.
 
 #### ris/data/GetPN
 *ris/data/GetPN* produces the surface's original, undisplaced **Po** and **No** values. These are used by the Material Layering System to generate the final displaced surface **P** and shading normal values.
@@ -35,10 +35,10 @@ The *osl/material/PxrSurfaceAdapter's* purpose is to translate the output of the
 
 # User Interface
 
-## osl/material/PxrSurface
-The *osl/material/PxrSurface* shader node contains parameters for defining a layerable material. The bxdf parameters are based on the PxrSurface shader. The displacement parameters allow for float and vector displacements. There are also parameters for controlling how the material is combined with other material layers.
+## osl/material/v1_PxrSurface
+The *osl/material/v1_PxrSurface* shader node contains parameters for defining a layerable material. The bxdf parameters are based on the PxrSurface shader. The displacement parameters allow for float and vector displacements. There are also parameters for controlling how the material is combined with other material layers.
 
-In the following parameter lists, the *osl/material/PxrSurface* shader is referenced in the **nodeType** parameter of a **PrmanShadingNode**, and the node's **name** is *material_PxrSurface*.
+In the following parameter lists, the *osl/material/v1_PxrSurface* shader is referenced in the **nodeType** parameter of a **PrmanShadingNode**, and the node's **name** is *material_v1_PxrSurface*.
 
 | Material, Pattern Ramp, Displacement, and Global Parameters | Clear Coat, Primary, and Secondary Specular Parameters |
 | :---------------------------------------------------------: | :----------------------------------------------------: |
