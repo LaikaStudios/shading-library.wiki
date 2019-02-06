@@ -13,7 +13,7 @@ Other layering systems use separate shading graphs for the bxdf and displacement
 # Implementation
 The Material Layering System is built on four custom [RenderMan](https://renderman.pixar.com/product) shader nodes and a [Katana](https://www.foundry.com/products/katana) macro. Only the [osl/material/PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#oslmaterialpxrsurface) shader node and the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls) macro are used directly. The other three shaders are "glue" nodes that are contained inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls) macro.
 
-## osl/material/PxrSurface
+## osl/material/v1_PxrSurface
 The [osl/material/v1_PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#oslmaterialpxrsurface-1) shader node defines a single material based on the [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) bxdf responses plus a set of corresponding displacements. It forms a complete, individual material, allowing control over all the connectable (non-constant) surface response parameters and surface displacements. It is this node that is layered with other *osl/material/v1_PxrSurface* nodes to define a multi-layered material.
 
 ## Material_v1_PxrSurfaceControls & Material_v1_PxrSurfaceMulti
