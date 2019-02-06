@@ -25,6 +25,12 @@ These shaders are used inside the [Material_v1_PxrSurface](https://github.com/La
 #### osl/material/v1_PxrSurfaceAdapter
 The *osl/material/v1_PxrSurfaceAdapter's* purpose is to translate the output of the last *osl/material/v1_PxrSurface* shader in a Material Layering chain to the parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN22/PxrSurface) shader, and to output other values used for controlling displacement.
 
+#### osl/material/v1_PxrSurfaceCompositor
+The *osl/material/v1_PxrSurfaceCompositor's* purpose is to composite two *osl/material/v1_PxrSurface* shaders together.
+
+#### osl/utility/DoubleSocket
+This is used to connect two Socket outputs together.
+
 #### ris/data/GetPN
 *ris/data/GetPN* produces the surface's original, undisplaced **Po** and **No** values. These are used by the Material Layering System to generate the final displaced surface **P** and shading normal values.
 
