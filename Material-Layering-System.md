@@ -10,7 +10,7 @@ First, the Material Layering System encapsulates a material, which is the combin
 
 Other layering systems use separate shading graphs for the bxdf and displacement portions, which makes using them extremely cumbersome and non-intuitive, and their layering is based on low-level mixing nodes that require the shading network author to manually construct all aspects of their combination. This results in very complicated shading graphs which are extremely difficult to navigate and modify, as there is no way to cleanly define a single material separate from its combination with the rest of the materials in the overall bxdf and displacement networks.
 
-The **scene/MultiLayer.katana** file contains an example scene using the Material Layering System.
+The **scene/Teapot.katana** file contains an example scene using the Material Layering System.
 
 # Implementation
 The Material Layering System is built on four custom [RenderMan](https://renderman.pixar.com/product) shader nodes and a [Katana](https://www.foundry.com/products/katana) macro. Only the [osl/material/PxrSurface](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#oslmaterialpxrsurface) shader node and the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls) macro are used directly. The other three shaders are "glue" nodes that are contained inside the [PxrSurface_Controls](https://github.com/LaikaStudios/shading-library/wiki/Material-Layering-System/#pxrsurface_controls) macro.
