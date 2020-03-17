@@ -12,7 +12,7 @@ using a simple mechanism to define their layering order and masking behavior.
 Adding, removing, or altering a single material layer is trivial and involves handling just a single node in the shading graph.
 All interactions with the other layered materials maintain their physically correct combination with the altered node and each other.
 
-![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/v2/Teapot.katana.jpg)
+![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/Teapot.katana.jpg)
 
 Other layering systems use separate shading graphs for the bxdf and displacement portions, which makes using them extremely cumbersome and non-intuitive, and their layering is based on low-level mixing nodes that require the shading network author to manually construct all aspects of their combination.
 This results in very complicated shading graphs which are extremely difficult to navigate and modify, as there is no way to cleanly define a single material separate from its combination with the rest of the materials in the overall bxdf and displacement networks.
