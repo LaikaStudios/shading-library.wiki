@@ -21,10 +21,10 @@ This results in very complicated shading graphs which are extremely difficult to
 ## Current Versions
 These are the current Material Layering System versions.
 
-### [v1 Material Layering System](https://github.com.LaikaStudios/shading-library/wiki/v1_Material-Layering-System)
+### [v1 Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/v1_Material-Layering-System)
 
 This is the initial version built using RenderMan 22 and Katana 3.0.
 
-### [v2 Material Layering System](https://github.com.LaikaStudios/shading-library/wiki/v2_Material-Layering-System)
+### [v2 Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/v2_Material-Layering-System)
 
 This is the latest development version built using RenderMan 23 and Katana 3.2+.
