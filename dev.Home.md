@@ -2,7 +2,7 @@ Since the shading-library repository contains only those portions of Laika's Pro
 
 Documentation for a specific branch is accessible on the sidebar to the right.
 
-# Material Layering System
+# [Material Layering System](https://github.com)
 
 The term "material" is somewhat overloaded. One use refers to a relatively thin layer of a single substance with its own individual bxdf response characteristics, as in [A Comprehensive Framework for Rendering Layered Materials](http://www.cs.cornell.edu/projects/layered-sg14/) (http://www.cs.cornell.edu/projects/layered-sg14/layered.pdf).
 
