@@ -1,16 +1,46 @@
 # v2 Introduction
-The v2 Material Layering System encapsulates a material, which is the combination of a set of responses to illumination (the set of bxdf's) ***plus*** the surface displacement, into a single shading node.
-Secondly, it allows materials to be layered one over the other
-using a simple mechanism to define their layering order.
-Adding, removing, or altering a single material layer is trivial and involves handling just a single node.
-All interactions with the other layered materials maintain their physically correct combination with the altered node and each other.
 
-![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/v2/Teapot.katana.jpg)
+## Building Instructions
+The Production Shading Library at Laika is developed in a [Linux](https://en.wikipedia.org/wiki/Linux) environment. Specifically, [Fedora](https://getfedora.org). This initial release does not contain any facilities for building in other operating system environments. That said, as long as the necessary `c++` compatible compiler and `make` and `rsync` commands are available, it should be trivial to build the shading-library code on other platforms.
 
-Other layering systems use separate shading graphs for the bxdf and displacement portions, which makes using them extremely cumbersome and non-intuitive, and their layering is based on low-level mixing nodes that require the shading network author to manually construct all aspects of their combination.
-This results in very complicated shading graphs which are extremely difficult to navigate and modify, as there is no way to cleanly define a single material separate from its combination with the rest of the materials in the overall bxdf and displacement networks.
+To build the contents, execute
 
-The **scene/Teapot.katana** file contains an example scene using the Material Layering System.
+    make clean; make
+
+in your local checkout directory of the shading-library. This will put the built contents in a `build` sub-directory.
+
+## Katana Environment
+Assuming you checked out this git repository to `~/shading-library` and have built it, katana's execution environment should have the following environment variables set. Make any alterations necessary for your specific set of software.
+
+Using `bash` shell:
+
+    # Shading-library installation location.
+    export SHADING_LIBRARY="${HOME}/shading-library"
+
+    # Pixar installation location.
+    export PIXAR_ROOT="/opt/pixar"
+
+    # RenderMan version.
+    export RMAN_MAJOR="23"
+    export RMAN_MINOR="2"
+    export RMAN_MICRO=""
+    export RMAN_VERSION="${RMAN_MAJOR}.${RMAN_MINOR}${RMAN_MICRO}"
+
+    # Katana version.
+    export KATANA_MAJOR="3"
+    export KATANA_MINOR="2"
+    export KATANA_MICRO="v4"
+    export KATANA_SHORT_VERSION="${KATANA_MAJOR}.${KATANA_MINOR}"
+
+    # RenderMan and shading-library software locations.
+    export RMANTREE="${PIXAR_ROOT}/RenderManProServer-${RMAN_VERSION}"
+    export RFK_LOCATION="${PIXAR_ROOT}/RenderManForKatana-${RMAN_VERSION}-katana${KATANA_SHORT_VERSION}"
+    export RMAN_RIXPLUGINPATH="${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins"
+    export RMAN_SHADERPATH="${SHADING_LIBRARY}/build:${RMANTREE}/lib/plugins:${RMANTREE}/lib/shaders"
+
+    # Katana resource locations.
+    export KATANA_RESOURCES="${RFK_LOCATION}/plugins/Resources/PRMan${RMAN_MAJOR}:${SHADING_LIBRARY}/katana"
+
 
 # Implementation
 The Material Layering System is built on four custom [RenderMan](https://renderman.pixar.com/product) shader nodes and a [Katana](https://www.foundry.com/products/katana) macro.
