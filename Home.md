@@ -1,1 +1,1 @@
-Documentation for a specific branch is accessible on the sidebar to the right.
+Wiki documentation for each branch is accessible from the sidebar to the right.
