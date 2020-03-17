@@ -1,4 +1,3 @@
-# Contents
 Since the shading-library repository contains only those portions of Laika's Production Shading Library that have been open sourced, each component, along with any specific revisions, is documented individually in the following sections.
 
 # Material Layering System
