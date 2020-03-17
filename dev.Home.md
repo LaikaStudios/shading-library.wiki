@@ -8,7 +8,7 @@ The term "material" is somewhat overloaded. One use refers to a relatively thin 
 
 I use the word "stratum" to refer to such an individual bxdf response layer, and the word "material" for the aggregate of such layered strata. In this way, a surface shader such as [PxrSurface](https://rmanwiki.pixar.com/display/REN23/PxrSurface), which contains a number of individual bxdf responses (i.e. strata), defines the response characteristics of a single *material.*
 
-The Material Layering System consists of two parts. First, it encapsulates a material, which is the combination of a set of responses to illumination (the set of bxdf's) ***plus*** the surface displacement, into a single shading node.
+The [Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/dev.Material-Layering-System) consists of two parts. First, it encapsulates a material, which is the combination of a set of responses to illumination (the set of bxdf's) ***plus*** the surface displacement, into a single shading node.
 Second, it allows material nodes to be layered one over the other
 using a simple mechanism to define their layering order and masking behavior.
 Adding, removing, or altering a single material layer is trivial and involves handling just a single node in the shading graph.
