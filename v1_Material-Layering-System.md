@@ -1,6 +1,4 @@
-# v1 Material Layering System
-
-## Building Instructions
+# Building Instructions
 The Production Shading Library at Laika is developed in a [Linux](https://en.wikipedia.org/wiki/Linux) environment. Specifically, [Fedora](https://getfedora.org). This initial release does not contain any facilities for building in other operating system environments. That said, as long as the necessary `c++` compatible compiler and `make` and `rsync` commands are available, it should be trivial to build the shading-library code on other platforms.
 
 To build the contents, execute
@@ -9,7 +7,7 @@ To build the contents, execute
 
 in your local checkout directory of the shading-library. This will put the built contents in a `build` sub-directory.
 
-## Katana Environment
+# Katana Environment
 Assuming you checked out this git repository to `~/shading-library` and have built it, katana's execution environment should have the following environment variables set. Make any alterations necessary for your specific set of software.
 
 Using `bash` shell:
