@@ -16,14 +16,3 @@ All interactions with the other layered materials maintain their physically corr
 
 Other layering systems use separate shading graphs for the bxdf and displacement portions, which makes using them extremely cumbersome and non-intuitive, and their layering is based on low-level mixing nodes that require the shading network author to manually construct all aspects of their combination.
 This results in very complicated shading graphs which are extremely difficult to navigate and modify, as there is no way to cleanly define a single material separate from its combination with the rest of the materials in the overall bxdf and displacement networks.
-
-## Current Versions
-These are the current Material Layering System versions.
-
-### [v1 Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/v1_Material-Layering-System)
-
-This is the initial version built using RenderMan 22 and Katana 3.0.
-
-### [v2 Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/v2_Material-Layering-System)
-
-This is the latest development version built using RenderMan 23 and Katana 3.2+.
