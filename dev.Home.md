@@ -1,7 +1,5 @@
 Since the shading-library repository contains only those portions of Laika's Production Shading Library that have been open sourced, each component, along with any specific revisions, is documented individually in the following sections.
 
-Documentation for a specific branch is accessible on the sidebar to the right.
-
 # [Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/dev.Material-Layering-System)
 
 The term "material" is somewhat overloaded. One use refers to a relatively thin layer of a single substance with its own individual bxdf response characteristics, as in [A Comprehensive Framework for Rendering Layered Materials](http://www.cs.cornell.edu/projects/layered-sg14/) (http://www.cs.cornell.edu/projects/layered-sg14/layered.pdf).
