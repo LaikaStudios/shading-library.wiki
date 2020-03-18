@@ -4,12 +4,25 @@ These two shaders, and the top-level Material Parameters, are contained in the s
 
 # Material_v2_NMC
 
+In the Katana Node Graph, you can [Tab-create](https://learn.foundry.com/katana/Content/ug/working_with_nodes/adding_nodes.html) a [Material_v2_NMC](https://github.com/LaikaStudios/shading-library/tree/dev/katana/Macros) node.
+
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_NMC.macro.png)
 
-The **Material_v2_NMC** Parameters set the constant, non-connectable attributes that control the PxrSurface shading computations. Since these are constants of the PxrSurface shader, these settings will apply to all the Material Layers it contains.
+The **Material_v2_NMC** node's Parameters set the constant, non-connectable attributes that control the PxrSurface shading computations. Since these are constants of the PxrSurface shader, these settings will apply to all the Material Layers it contains.
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_NMC.params.png)
 
 # Material_v2_Shaders
 
-Inside the Material_v2_NMC node is a **Material_v2_Shaders** ShadingGroup node.
+Inside the Material_v2_NMC [NetworkMaterialCreate](https://learn.foundry.com/katana/Content/ug/adding_assigning_materials/using_networkmaterialcreate.html) node is a **Material_v2_Shaders** [ShadingGroup](https://learn.foundry.com/katana/Content/ug/adding_assigning_materials/using_the_shadinggroup_node.html) node.
+
+![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_Shaders.png)
+
+This node generates the **prmanBxdf** and **prmanDisplacement** Outputs that define the surface shading and displacement for [RenderMan 23](https://rmanwiki.pixar.com/display/REN23/RenderMan+23+Documentation) renderings.
+
+The _MaterialInput_ connection is where the base Layered Material defined by a **material_v2_PxrSurface** node is connected.
+
+# material_v2_PxrSurface
+
+The **material_v2_PxrSurface** node is a [PrmanShadingNode](https://learn.foundry.com/katana/Content/rg/3d_nodes/prmanshadingnode.html) that has a shading-library [osl/material/v2_PxrSurface](https://github.com/LaikaStudios/shading-library/blob/dev/osl/material/v2_PxrSurface.osl) shader as its **nodeType**.
+
