@@ -7,3 +7,5 @@ These two shaders, and the top-level Material Parameters, are contained in the s
 The **Material_v2_NMC** Parameters set the constant, non-connectable attributes that control the PxrSurface shading computations. Since these are constants of the PxrSurface shader, these settings will apply to all the Material Layers it contains.
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_NMC.params.png)
+
+Inside the Material_v2_NMC node is a **Material_v2_Shaders** ShadingGroup node.
