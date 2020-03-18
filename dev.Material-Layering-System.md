@@ -1,1 +1,1 @@
-The Material Layering System is built on 
+The Material Layering System uses the [NetworkMaterialCreate](https://learn.foundry.com/katana/Content/ug/adding_assigning_materials/using_networkmaterialcreate.html) and [ShadingGroup](https://learn.foundry.com/katana/Content/ug/adding_assigning_materials/using_the_shadinggroup_node.html) nodes available in Katana version 3.2 and higher.
