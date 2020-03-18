@@ -6,6 +6,8 @@ These two shaders, and the top-level Material Parameters, are contained in the s
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_NMC.macro.jpg)
 
+![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_NMC.macro.png)
+
 The **Material_v2_NMC** Parameters set the constant, non-connectable attributes that control the PxrSurface shading computations. Since these are constants of the PxrSurface shader, these settings will apply to all the Material Layers it contains.
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_NMC.params.png)
