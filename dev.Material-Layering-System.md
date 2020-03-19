@@ -32,4 +32,4 @@ The osl/material/v2_PxrSurface shader's Parameters completely encapsulate a sing
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/material_v2_PxrSurface.params.png)
 
-All the connectable parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN23/PxrSurface) shader are available, but in a more user-friendly and enhanced interface, where every parameter is clearly and thoroughly documented.
+All the connectable parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN23/PxrSurface) shader are available, but in a more user-friendly and enhanced interface, where every parameter is clearly and thoroughly documented, along with controls to define the Material's displacement and it combines with other Material Layers.
