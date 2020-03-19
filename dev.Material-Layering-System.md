@@ -18,17 +18,17 @@ Inside the Material_v2_NMC [NetworkMaterialCreate](https://learn.foundry.com/kat
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_Shaders.png)
 
-The Material_v2_Shaders node generates the `prmanBxdf` and `prmanDisplacement` outputs that define the surface shading and displacement for [RenderMan 23](https://rmanwiki.pixar.com/display/REN23/RenderMan+23+Documentation) renderings.
-
-The Material_v2_Shaders `MaterialInput` connection is where the base Layered Material defined by a **material_v2_PxrSurface** node is connected.
-
-![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/material_v2_PxrSurface.png)
+The Material_v2_Shaders node generates the `prmanBxdf` and `prmanDisplacement` outputs that define the surface and displacement shaders for [RenderMan 23 for Katana](https://rmanwiki.pixar.com/display/RFK23/RenderMan+23+for+Katana) renderings.
 
 ## material_v2_PxrSurface
 
-The material_v2_PxrSurface node is a [PrmanShadingNode](https://learn.foundry.com/katana/Content/rg/3d_nodes/prmanshadingnode.html) that has a shading-library [osl/material/v2_PxrSurface](https://github.com/LaikaStudios/shading-library/blob/dev/osl/material/v2_PxrSurface.osl) shader as its `nodeType`. Using the supplied [ShadingNodeMenu.py](https://github.com/LaikaStudios/shading-library/blob/dev/katana/UIPlugins/ShadingNodeMenu.py) katana UIPlugin script, you can type **alt+p** or use the **Tab** menu inside the Material_v2_NMC node to create a new instance of a material_v2_PxrSurface Material.
+The Material_v2_Shaders `MaterialInput` connection is where the base Material defined by a **material_v2_PxrSurface** node is connected.
 
-This shader's Parameters completely define a single Material's response to illumination as well as its surface displacement.
+![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/material_v2_PxrSurface.png)
+
+The material_v2_PxrSurface node is a [PrmanShadingNode](https://learn.foundry.com/katana/Content/rg/3d_nodes/prmanshadingnode.html) that has an [osl/material/v2_PxrSurface](https://github.com/LaikaStudios/shading-library/blob/dev/osl/material/v2_PxrSurface.osl) shader as its `nodeType`. Using the supplied [ShadingNodeMenu.py](https://github.com/LaikaStudios/shading-library/blob/dev/katana/UIPlugins/ShadingNodeMenu.py) katana UIPlugin script, you can type **alt+p**, or use the **Tab** menu, inside the Material_v2_NMC node to create a new instance of an osl/material/v2_PxrSurface Material.
+
+The osl/material/v2_PxrSurface shader's Parameters completely encapsulate a single Material's response to illumination as well as its surface displacement.
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/material_v2_PxrSurface.params.png)
 
