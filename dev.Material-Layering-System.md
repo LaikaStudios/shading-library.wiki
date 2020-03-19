@@ -35,3 +35,8 @@ The osl/material/v2_PxrSurface shader's Parameters completely encapsulate a sing
 All the connectable parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN23/PxrSurface) shader are available, but in a more user-friendly and enhanced interface, where every parameter is clearly and thoroughly documented, along with controls to define the Material's displacement and how it relates to other Material Layers.
 
 Each response has its own **Enable** parameter. Initially, all responses are disabled. The more responses that are enabled, the more computation the PxrSurface shader must do: for greatest efficiency, only enable those responses that are necessary to create the Material.
+
+
+| Expanded Parameter Set |
+| :---------------------------------------------------------: |
+| ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/material_v2_PxrSurface.params.expanded.png) |
