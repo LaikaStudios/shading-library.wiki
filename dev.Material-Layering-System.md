@@ -18,7 +18,7 @@ Inside the Material_v2_NMC [NetworkMaterialCreate](https://learn.foundry.com/kat
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Material_v2_Shaders.png)
 
-The Material_v2_Shaders ShadingGroup contains the PxrSurface shader and a displacement shader. It generates the `prmanBxdf` and `prmanDisplacement` outputs that define the bxdf and displacement shaders for [RenderMan 23 for Katana](https://rmanwiki.pixar.com/display/RFK23/RenderMan+23+for+Katana) renderings.
+The Material_v2_Shaders ShadingGroup contains the PxrSurface shader and a displacement shader and uses these to generate the `prmanBxdf` and `prmanDisplacement` outputs that define the bxdf and displacement shaders for [RenderMan 23 for Katana](https://rmanwiki.pixar.com/display/RFK23/RenderMan+23+for+Katana) renderings.
 
 ## osl/material/v2_PxrSurface
 
