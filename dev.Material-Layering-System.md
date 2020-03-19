@@ -30,7 +30,9 @@ The material_v2_PxrSurface node is a [PrmanShadingNode](https://learn.foundry.co
 
 The osl/material/v2_PxrSurface shader's Parameters completely encapsulate a single Material's response to illumination as well as its surface displacement.
 
-![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/material_v2_PxrSurface.params.png)
+| osl/material/v2_PxrSurface |
+| :---------------------------------------------------------: |
+|![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/material_v2_PxrSurface.params.png) |
 
 All the connectable parameters of a [PxrSurface](https://rmanwiki.pixar.com/display/REN23/PxrSurface) shader are available, but in a more user-friendly and enhanced interface, where every parameter is clearly and thoroughly documented, along with controls to define the Material's displacement and how it relates to other Material Layers.
 
