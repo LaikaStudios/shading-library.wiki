@@ -39,6 +39,6 @@ All the connectable parameters of a [PxrSurface](https://rmanwiki.pixar.com/disp
 Each response has its own **Enable** parameter. Initially, all responses are disabled. The more responses that are enabled, the more computation the PxrSurface shader must do: for greatest efficiency, only enable those responses that are necessary to create the Material.
 
 
-| osl/material/v2_PxrSurface Expanded |
+| Expanded osl/material/v2_PxrSurface |
 | :---------------------------------------------------------: |
 | ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/material_v2_PxrSurface.params.expanded.png) |
