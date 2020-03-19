@@ -8,7 +8,7 @@ I use the word "stratum" to refer to such an individual bxdf response layer, and
 
 The [Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/dev.Material-Layering-System) consists of two parts. First, it encapsulates a material, which is the combination of a set of responses to illumination (the set of bxdf's) ***plus*** the surface displacement, into a single shading node.
 Second, it allows material nodes to be layered one over the other
-using a simple mechanism to define their layering order and masking behavior.
+using a simple daisy-chain mechanism to define their layering order and masking behavior.
 Adding, removing, or altering a single material layer is trivial and involves handling just a single node in the shading graph.
 All interactions with the other layered materials maintain their physically correct combination with the altered node and each other.
 
