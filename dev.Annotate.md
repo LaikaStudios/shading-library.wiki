@@ -2,4 +2,4 @@ The Annotate displayfilter uses the [FreeType](https://www.freetype.org) library
 
 | ris/displayfilter/Annotate |
 | :---------------------------------------------------------: |
-|![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/displayfilter_Annotate.params.png) |
+|![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Annotate.params.png) |
