@@ -1,3 +1,7 @@
+# Contents
+- [Material Layering System](#material-layering-system)
+- [Annotate displayfilter](#annotate-displayfilter)
+
 Since the shading-library repository contains only those portions of Laika's Production Shading Library that have been open sourced, each component is described individually in the following sections.
 
 # [Material Layering System](https://github.com/LaikaStudios/shading-library/wiki/dev.Material-Layering-System)
