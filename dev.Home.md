@@ -23,4 +23,4 @@ The [Image Annotation Displayfiter](https://github.com/LaikaStudios/shading-libr
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Annotate.png)
 
-In this example, multiple displayfilters are combined using the [PxrDisplayfilterCombiner node in Katana](https://rmanwiki.pixar.com/pages/viewpage.action?pageId=47976682).
+In this example, multiple displayfilters are combined using the [PxrDisplayFilterCombiner node in Katana](https://rmanwiki.pixar.com/pages/viewpage.action?pageId=47976682).
