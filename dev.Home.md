@@ -17,9 +17,9 @@ All interactions with the other layered materials maintain their physically corr
 Other layering systems use separate shading graphs for the bxdf and displacement portions, which makes using them extremely cumbersome and non-intuitive, and their layering is based on low-level mixing nodes that require the shading network author to manually construct all aspects of their combination.
 This results in very complicated shading graphs which are extremely difficult to navigate and modify, as there is no way to cleanly define a single material separate from its combination with the rest of the materials in the overall bxdf and displacement networks.
 
-# [Image Annotation Displayfilter](https://github.com/LaikaStudios/shading-library/wiki/dev.Image-Annotation-Displayfilter)
+# [Image Annotation Displayfilter](https://github.com/LaikaStudios/shading-library/wiki/dev.Annotation)
 
-The [Image Annotation Displayfiter](https://github.com/LaikaStudios/shading-library/wiki/dev.Image-Annotation-Displayfilter) provides a fairly simple bit of functionality: annotate a rendered image. This [RenderMan Displayfilter](https://rmanwiki.pixar.com/display/REN23/Sample+and+Display+Filters) uses the [FreeType](https://www.freetype.org) library to determine the font used.
+The [Image Annotation Displayfiter](https://github.com/LaikaStudios/shading-library/wiki/dev.Annotation) provides a fairly simple bit of functionality: annotate a rendered image. This [RenderMan Displayfilter](https://rmanwiki.pixar.com/display/REN23/Sample+and+Display+Filters) uses the [FreeType](https://www.freetype.org) library to determine the font used.
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Annotate.png)
 
