@@ -19,7 +19,7 @@ This results in very complicated shading graphs which are extremely difficult to
 
 # [Image Annotation Displayfilter](https://github.com/LaikaStudios/shading-library/wiki/dev.Image-Annotation-Displayfilter)
 
-The [Image Annotation Displayfiter](https://github.com/LaikaStudios/shading-library/wiki/dev.Image-Annotation-Displayfilter) provides a fairly simple bit of functionality: annotate a rendered image. This [RenderMan displayfilter](https://rmanwiki.pixar.com/display/REN23/Sample+and+Display+Filters) uses the [FreeType](https://www.freetype.org) library to determine the font used.
+The [Image Annotation Displayfiter](https://github.com/LaikaStudios/shading-library/wiki/dev.Image-Annotation-Displayfilter) provides a fairly simple bit of functionality: annotate a rendered image. This [RenderMan Displayfilter](https://rmanwiki.pixar.com/display/REN23/Sample+and+Display+Filters) uses the [FreeType](https://www.freetype.org) library to determine the font used.
 
 ![](https://github.com/LaikaStudios/shading-library/blob/dev/wiki_images/Annotate.png)
 
