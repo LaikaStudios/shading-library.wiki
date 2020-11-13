@@ -1,4 +1,4 @@
-# Introduction
+# Overview
 
 The foundation of Laika's Shading Library is based on a few core concepts:
 
