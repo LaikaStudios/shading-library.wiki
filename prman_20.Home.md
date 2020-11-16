@@ -1,6 +1,6 @@
 # Introduction
 
-The [prman_20](https://github.com/LaikaStudios/shading-library/tree/prman_20) branch of Laika's Shading Library is the penultimate implementation based on the [RenderMan 20](https://renderman.pixar.com/resources/RenderMan_20/home.html)
+The [prman_20](https://github.com/LaikaStudios/shading-library/tree/prman_20) branch of Laika's Shading Library is the penultimate version based on the [RenderMan 20](https://renderman.pixar.com/resources/RenderMan_20/home.html)
 [Physically Plausible Shading](https://renderman.pixar.com/resources/RenderMan_20/physicallyPlausibleShadingInRSL.html) system and the
 [RenderMan Shading Language](https://renderman.pixar.com/resources/RenderMan_20/shadingLanguage.html).
 It makes extensive use of [Co-shaders](https://renderman.pixar.com/resources/RenderMan_20/shaderObjects.html), and is founded on a few core concepts:
