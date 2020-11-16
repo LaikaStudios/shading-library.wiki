@@ -1,6 +1,6 @@
 # Introduction
 
-The **prman_20** branch of Laika's Shading Library is the last version based on the [Physically Plausible Shading](https://renderman.pixar.com/resources/RenderMan_20/physicallyPlausibleShadingInRSL.html) system and the [RenderMan Shading Language](https://renderman.pixar.com/resources/RenderMan_20/shadingLanguage.html)
+The **prman_20** branch of Laika's Shading Library is the last version based on the [Physically Plausible Shading](https://renderman.pixar.com/resources/RenderMan_20/physicallyPlausibleShadingInRSL.html) system and the [RenderMan Shading Language](https://renderman.pixar.com/resources/RenderMan_20/shadingLanguage.html).
 
 The foundation of Laika's Shading Library is based on a few core concepts:
 
