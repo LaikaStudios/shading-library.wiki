@@ -3,11 +3,10 @@
 The [prman_20](https://github.com/LaikaStudios/shading-library/tree/prman_20) branch of Laika's Shading Library is the penultimate implementation based on the [RenderMan 20](https://renderman.pixar.com/resources/RenderMan_20/home.html)
 [Physically Plausible Shading](https://renderman.pixar.com/resources/RenderMan_20/physicallyPlausibleShadingInRSL.html) system and the
 [RenderMan Shading Language](https://renderman.pixar.com/resources/RenderMan_20/shadingLanguage.html).
+It makes extensive use of [Co-shaders](https://renderman.pixar.com/resources/RenderMan_20/shaderObjects.html), and is founded on a few core concepts:
 
-It makes extensive use of [Co-shaders](https://renderman.pixar.com/resources/RenderMan_20/shaderObjects.html), and its foundation is based on a few core concepts:
-
-  - One Material shader (template) is used to create surface shaders.
-  - Multiple Material shaders can be attached, as an ordered set of coshaders, to a given surface to layer multiple materials onto the surface.
+  - A Material template is used to create a Material shader. It encapsulates all characteristics of a physical material.
+  - Multiple Material shaders can be attached, as an ordered set of coshaders, to a given surface in order to layer multiple materials onto the object.
   - Displacement in each Material Layer is influenced by the displacements of the materials under it in an automatic, but user-controllable way. In this manner, a Material shader represents a true physical material and not simply a set of illumination responses.
   - The illumination produced by light sources can be influenced by specialized coshaders called Light Effectors, which can alter any characteristic of the illumination produced by the light. In this way, a small number of atomic light source shaders can be used to create an infinite variety of lights and lighting effects. These Light Effector effects can be associated with light sources, surfaces, or both.
   - An extensive Override mechanism. This allows any shader's effect or
