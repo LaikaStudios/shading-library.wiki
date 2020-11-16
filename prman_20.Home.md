@@ -1,10 +1,10 @@
 # Introduction
 
-The **prman_20** branch of Laika's Shading Library is the penultimate implementation based on the [RenderMan 20](https://renderman.pixar.com/resources/RenderMan_20/home.html)
+The [prman_20](https://github.com/LaikaStudios/shading-library/tree/prman_20) branch of Laika's Shading Library is the penultimate implementation based on the [RenderMan 20](https://renderman.pixar.com/resources/RenderMan_20/home.html)
 [Physically Plausible Shading](https://renderman.pixar.com/resources/RenderMan_20/physicallyPlausibleShadingInRSL.html) system and the
 [RenderMan Shading Language](https://renderman.pixar.com/resources/RenderMan_20/shadingLanguage.html).
 
-The foundation of Laika's Shading Library is based on a few core concepts:
+It makes extensive use of [Co-shaders](https://renderman.pixar.com/resources/RenderMan_20/shaderObjects.html), and its foundation is based on a few core concepts:
 
   - One Material shader (template) is used to create surface shaders.
   - Multiple Material shaders can be attached, as an ordered set of coshaders, to a given surface to layer multiple materials onto the surface.
