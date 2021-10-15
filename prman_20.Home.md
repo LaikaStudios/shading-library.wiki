@@ -5,7 +5,7 @@ The [prman_20](https://github.com/LaikaStudios/shading-library/tree/prman_20) br
 [RenderMan Shading Language](https://renderman.pixar.com/resources/RenderMan_20/shadingLanguage.html).
 It makes extensive use of [Co-shaders](https://renderman.pixar.com/resources/RenderMan_20/shaderObjects.html), and is founded on a few core concepts:
 
-  - A Material template is used to create a Material shader. It encapsulates all characteristics of a physical material.
+  - A Material template is used to create a Material shader. It encapsulates all characteristics of a physical material, including displacement.
   - Multiple Material shaders can be attached, as an ordered set of coshaders, to a given surface in order to layer multiple materials onto the object.
   - The Material shader itself is composed of a layered set of illumination Responses. Individual Responses are added to a given Material shader as determined by the characteristics of the material and the shader author. The interaction of these responses with each other and to illumination is, by default, designed to be energy conserving and physically correct.
   - Displacement in each Material Layer is influenced by the displacements of the materials under it in an automatic, but user-controllable way. In this manner, a Material shader represents a true physical material and not simply a set of illumination responses.
