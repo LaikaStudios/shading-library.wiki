@@ -48,7 +48,7 @@ In the following parameter lists, the *osl/material/v1_PxrSurface* shader is ref
 
 | Material, Pattern Ramp, Displacement, and Global Parameters | Clear Coat, Primary, and Secondary Specular Parameters |
 | :---------------------------------------------------------: | :----------------------------------------------------: |
-| ![](https://github.com/LaikaStudios/shading-library/blob/prman_22/wiki_images/materialPxrSurface00.png) | ![materialPxrSurfaceClearPrimarySecondary.png](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/materialPxrSurfaceClearPrimarySecondary.png) |
+| ![](https://github.com/LaikaStudios/shading-library/blob/prman_22/wiki_images/materialPxrSurface00.png) | ![](https://github.com/LaikaStudios/shading-library/blob/prman_22/wiki_images/materialPxrSurfaceClearPrimarySecondary.png) |
 
 | Iridescence, Fuzz, Diffuse, and Scatter Parameters | Subsurface, Glass, and Glow Parameters |
 | :------------------------------------------------: | :------------------------------------: |
