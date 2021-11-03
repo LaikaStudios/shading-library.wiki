@@ -14,4 +14,4 @@ It makes extensive use of [Co-shaders](https://renderman.pixar.com/resources/Ren
 
 ![Material](https://github.com/LaikaStudios/shading-library/blob/prman_20/doc/Material.jpg)
 
-The RenderMan shader authoring tool [Slim](https://renderman.pixar.com/resources/RenderMan_20/slimGettingStarted.html) is used to create networks of shading nodes (a.k.a. [templates](https://renderman.pixar.com/resources/RenderMan_20/Templates_Intro.html), define the shader network's end-user parameter interface, and build the network into a shader.
+The RenderMan shader authoring tool [Slim](https://renderman.pixar.com/resources/RenderMan_20/slimGettingStarted.html) is used to create, save, and update networks of shading nodes (in Slim parlance, a shading node is known as a [template](https://renderman.pixar.com/resources/RenderMan_20/Templates_Intro.html)), define the shader network's end-user parameter interface, and build the network into a shader.
