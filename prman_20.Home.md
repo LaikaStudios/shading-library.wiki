@@ -13,3 +13,5 @@ It makes extensive use of [Co-shaders](https://renderman.pixar.com/resources/Ren
   - A powerful, efficient, and extensive [Override](https://github.com/LaikaStudios/shading-library/wiki/prman_20.Overrides) mechanism. This allows any shader parameter's value to be easily overridden in highly specific and broadly configurable ways within the scene in order to tailor the rendered image as needed.
 
 ![Material](https://github.com/LaikaStudios/shading-library/blob/prman_20/doc/Material.jpg)
+
+The RenderMan shader authoring tool [Slim](https://renderman.pixar.com/resources/RenderMan_20/slimGettingStarted.html) is used to create networks of shading nodes, define the shader network's end-user parameter interface, and build the network into a shader.
