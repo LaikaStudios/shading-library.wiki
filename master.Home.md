@@ -42,4 +42,4 @@ This [RenderMan displayfilter](https://rmanwiki.pixar.com/display/REN23/Sample+a
 ![](https://github.com/LaikaStudios/shading-library/blob/master/wiki_images/Annotate.png)
 
 In this example, multiple displayfilters are combined using the
-[PxrDisplayFilterCombiner node in Katana](https://rmanwiki.pixar.com/pages/viewpage.action?pageId=47976682).
+[PxrDisplayFilterCombiner node in Katana](https://rmanwiki.pixar.com/pages/viewpage.action?pageId=56496700).
