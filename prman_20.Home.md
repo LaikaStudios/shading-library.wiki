@@ -14,6 +14,6 @@ It makes extensive use of [Co-shaders](https://renderman.pixar.com/resources/Ren
 
 ![Material](https://github.com/LaikaStudios/shading-library/blob/prman_20/doc/Material.jpg)
 
-When Materials and their Responses are combined, only those that can contribute to the resulting image are sampled according to their degree of contribution to the end result. In this way, even though the number of layered Materials and their Responses can be large, no computation is wasted on bxdfs that aren't relevant for a given pixel.
+When Materials and their Responses are combined, only those that can contribute to the resulting image are sampled according to their degree of contribution to the end result. In this way, even though the number of layered Materials and their Responses can be large, no computation is wasted on bxdfs that aren't relevant for a given pixel. In practice, this system was very efficient, resulting in frame render times well below the industry average.
 
 The RenderMan shader authoring tool [Slim](https://renderman.pixar.com/resources/RenderMan_20/slimGettingStarted.html) is used to create, save, and update networks of shading nodes (in Slim parlance, a shading node is known as a [template](https://renderman.pixar.com/resources/RenderMan_20/Templates_Intro.html)), define the shader network's end-user parameter interface, and build the network into a shader.
